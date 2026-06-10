@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Anupam Srivastava
 
-<!--
-**anupam030/anupam030** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Software Engineer (13+ years) in backend and distributed systems, now focused on building production AI/GenAI software.
 
-Here are some ideas to get you started:
+I turn LLMs into reliable, grounded systems — retrieval pipelines, agents, and the infrastructure around them — backed by a long career shipping scalable backend services at TELUS, Vuclip/Viu (OTT), Siemens, Citi, and Samsung.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm building right now
+
+- A **RAG system** on PostgreSQL + pgvector — hybrid vector + keyword retrieval, an evaluation harness, served behind a FastAPI endpoint
+- Next: an **agentic tool-use** project, then a domain-specific AI assistant for OTT/content
+
+## How I work
+
+At TELUS I've worked AI-natively over the past year — delivering features through agentic coding workflows while owning architecture and business logic, and generating observability dashboards and alerting for cloud-native services (Pub/Sub, Cloud Run, Cloud Functions, Kubernetes).
+
+## Tech
+
+- **AI / GenAI:** LLM APIs, RAG, embeddings, vector search (pgvector), prompt engineering, agents
+- **Backend:** Java, Spring Boot, microservices, event-driven architecture (Kafka, RabbitMQ)
+- **Data:** PostgreSQL, Redis, MySQL
+- **Cloud & Infra:** GCP, AWS, Azure, Kubernetes, Docker, CI/CD
+
+## Background
+
+13+ years across IIoT (Siemens MindSphere), OTT/content (TELUS Optik TV, Viu), payments (Citi), and consumer apps (Samsung) — designing scalable systems, leading migrations (Oracle → Postgres, on-prem → cloud), and mentoring engineers.
+
+## Reach me
+
+- LinkedIn: https://www.linkedin.com/in/anupam030
+
+*Open to AI Software Engineer / GenAI roles — remote or relocation.*
