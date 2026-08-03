@@ -1,31 +1,39 @@
 # Hi, I'm Anupam Srivastava
 
-Senior Software Engineer (13+ years) in backend and distributed systems, now focused on building production AI/GenAI software.
+Senior Software Engineer with 13+ years of experience building backend and distributed systems across OTT, IIoT, fintech, and cloud platforms. I now focus on production Applied AI systems—RAG pipelines, agentic workflows, evaluation, observability, and the reliable infrastructure around them.
 
-I turn LLMs into reliable, grounded systems — retrieval pipelines, agents, and the infrastructure around them — backed by a long career shipping scalable backend services at TELUS, Vuclip/Viu (OTT), Siemens, Citi, and Samsung.
+I have shipped scalable systems at TELUS, Vuclip/Viu, Siemens, Citi, and Samsung, combining hands-on engineering with architecture ownership and technical leadership.
 
-## What I'm building right now
+## What I'm building
 
-- A **RAG system** on PostgreSQL + pgvector — hybrid vector + keyword retrieval, an evaluation harness, served behind a FastAPI endpoint
-- Next: an **agentic tool-use** project, then a domain-specific AI assistant for OTT/content
+### [Catalog QC & Enrichment Agent](https://github.com/anupam030/Catalog-QC-and-Enrichment-Agent)
 
-## How I work
+A production-minded framework for validating and enriching large content catalogs.
 
-At TELUS I've worked AI-natively over the past year — delivering features through agentic coding workflows while owning architecture and business logic, and generating observability dashboards and alerting for cloud-native services (Pub/Sub, Cloud Run, Cloud Functions, Kubernetes).
+The current foundation provides config-driven validation, deterministic reporting, resilient batch ingestion, and automated tests. It is evolving toward retrieval-assisted enrichment, confidence-based human review, measurable evaluations, observability, and AWS deployment.
 
-## Tech
+The core architecture is domain-agnostic, allowing adapters for OTT, e-commerce, and other catalog-heavy domains.
 
-- **AI / GenAI:** LLM APIs, RAG, embeddings, vector search (pgvector), prompt engineering, agents
-- **Backend:** Java, Spring Boot, microservices, event-driven architecture (Kafka, RabbitMQ)
+## Applied AI experience
+
+At TELUS, I built and operated cloud-native backend services and developed an internal multimodal RAG assistant for team knowledge. It processed training documents, presentations, generated captions, videos, and project history from sources such as Confluence.
+
+My work combines AI capabilities with the engineering required to operate them reliably: retrieval quality, evaluation, service integration, observability, failure handling, and scalable cloud infrastructure.
+
+## Technology
+
+- **Applied AI:** LLM APIs, RAG, embeddings, vector search, pgvector, agents, evaluation
+- **Backend:** Java, Spring Boot, Python, FastAPI, microservices, REST APIs
+- **Distributed systems:** Kafka, RabbitMQ, event-driven architecture, resilient batch processing
 - **Data:** PostgreSQL, Redis, MySQL
-- **Cloud & Infra:** GCP, AWS, Azure, Kubernetes, Docker, CI/CD
+- **Cloud and infrastructure:** AWS, GCP, Azure, Kubernetes, Docker, CI/CD
 
 ## Background
 
-13+ years across IIoT (Siemens MindSphere), OTT/content (TELUS Optik TV, Viu), payments (Citi), and consumer apps (Samsung) — designing scalable systems, leading migrations (Oracle → Postgres, on-prem → cloud), and mentoring engineers.
+My experience spans OTT and content platforms (TELUS Optik TV and Viu), industrial IoT (Siemens MindSphere), payments (Citi), and consumer applications (Samsung). I have designed scalable services, led Oracle-to-PostgreSQL and on-premises-to-cloud migrations, improved production reliability, and mentored engineers.
 
-## Reach me
+## Connect
 
-- LinkedIn: https://www.linkedin.com/in/anupam030
+- [LinkedIn](https://www.linkedin.com/in/anupam030)
 
-*Open to AI Software Engineer / GenAI roles — remote or relocation.*
+Open to Senior Applied AI, AI Software Engineering, Backend, and Distributed Systems opportunities—remote or relocation.
